@@ -1,0 +1,14 @@
+{
+    "properties": [
+        {
+            "name": "spring.security.secret-key",
+            "type": "java.lang.String",
+            "description": "Key used to encrypt and sign a JWT token"
+        },
+        {
+            "name": "spring.security.expiration-time",
+            "type": "java.lang.Long",
+            "description": "Expiration time for a JWT token"
+        }
+    ]
+}
